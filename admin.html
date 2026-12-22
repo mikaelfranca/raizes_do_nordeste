@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Administração | Raízes do Nordeste</title>
+<link rel="stylesheet" href="/static/style.css">
+<script type="module" src="/static/admin.js"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/">Raízes do Nordeste</a><a class="outline admin-link" href="/">Voltar ao cardápio</a></header>
+<main class="admin-main">
+<section class="admin-box" id="login-section">
+<h1>Administração</h1>
+<form id="login-form">
+<label>Usuário<input name="username" type="text" value="Mikael Silva de Lima França" autocomplete="username" required></label>
+<label>Senha<input name="password" type="password" value="4392024" autocomplete="current-password" required></label>
+<button class="confirm" type="submit">Entrar</button>
+<p id="login-error" class="error-text" role="alert"></p>
+</form>
+</section>
+<section id="dashboard" hidden>
+<div class="admin-heading"><div><h1>Administração</h1><p>Raízes do Nordeste</p></div><button id="logout" class="outline">Sair</button></div>
+<section class="admin-box">
+<h2>Configuração do pagamento</h2>
+<p>Ambiente de testes. Selecione a resposta que será retornada na próxima tentativa de pagamento.</p>
+<form id="payment-form">
+<label for="scenario">Resposta do serviço</label>
+<select id="scenario"><option value="APROVADO">Aprovado</option><option value="RECUSADO">Recusado</option><option value="TIMEOUT">Indisponível</option></select>
+<button type="submit" class="confirm">Salvar</button>
+</form>
+<p id="payment-feedback" role="status"></p>
+</section>
+<section class="admin-box">
+<div class="admin-heading"><h2>Pedidos</h2><button class="outline" id="refresh">Atualizar</button></div>
+<div id="orders"></div>
+<p id="order-feedback" role="status"></p>
+</section>
+</section>
+</main>
+</body>
+</html>

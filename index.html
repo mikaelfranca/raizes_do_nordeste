@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raízes do Nordeste | Pedidos</title>
+<link rel="stylesheet" href="/static/style.css">
+<script type="module" src="/static/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/" aria-label="Raízes do Nordeste, início">Raízes do Nordeste</a>
+  <nav aria-label="Navegação principal">
+    <button class="nav-btn active" data-nav="menu">Cardápio</button>
+    <button class="nav-btn" data-nav="history">Meus pedidos</button>
+    <button class="nav-btn" data-nav="loyalty">Fidelidade</button>
+  </nav>
+  <div class="top-controls">
+    <a class="outline admin-link" href="/admin">Administração</a>
+  </div>
+</header>
+<main class="layout">
+  <section class="catalog" aria-labelledby="title">
+    <h1 id="title">Cardápio</h1>
+    <div class="filterbar">
+      <div id="categories" class="categories" aria-label="Categorias"></div>
+    </div>
+    <div class="promo"><strong>10% de desconto</strong> em pedidos a partir de R$ 100,00.</div>
+    <div id="products" class="products" aria-live="polite"><p>Carregando cardápio...</p></div>
+  </section>
+  <aside class="cart-panel" aria-labelledby="cart-title">
+    <div class="cart-heading"><h2 id="cart-title">Seu pedido</h2><span id="cart-count"></span></div>
+    <div class="cart-content">
+      <div id="cart" class="cart-items" aria-live="polite"></div>
+      <div id="totals"></div>
+      <div class="pickup"><strong>Retirada no restaurante</strong></div>
+      <label class="checkline"><input type="checkbox" id="consent"> <span id="consent-label">Participar do programa de fidelidade (opcional)</span></label>
+      <button class="text-btn" id="privacy">Aviso de privacidade</button>
+      <button id="confirm" class="confirm" disabled>Confirmar pedido</button>
+      <div id="feedback" class="feedback" aria-live="polite" role="status" hidden></div>
+    </div>
+  </aside>
+</main>
+<footer><span>Raízes do Nordeste</span><a href="/docs" target="_blank" rel="noopener">Documentação da API</a></footer>
+<dialog id="modal"><div class="dialog-header"><h2 id="modal-title"></h2><button id="close-modal" class="outline" aria-label="Fechar">Fechar</button></div><div id="modal-body"></div></dialog>
+</body>
+</html>
